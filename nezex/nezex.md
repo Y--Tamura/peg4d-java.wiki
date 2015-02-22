@@ -1,7 +1,7 @@
 # NEZEX
 
-最新版はY--Tamura/peg4d-javaのnezexブランチです  
-正規表現PEGは /src/resource/regex.p4d にありまぁす
+最新版はY--Tamura/peg4d-javaの[nezex](https://github.com/Y--Tamura/peg4d-java/tree/nezex)ブランチです  
+正規表現PEGは [/src/resource/regex.p4d](https://github.com/Y--Tamura/peg4d-java/blob/nezex/src/resource/regex.p4d) にありまぁす
 
 実行コマンドは  
 `java -jar nez-x.x.x.jar nezex -r <regexfile> -i <inputfile> -o <outputpegfile>`  
@@ -68,7 +68,7 @@ setに一文字ずつ格納していくのがこれと下記２クラスの共�
 ### <a name="ObjCharBra"> RegCharBracket
 正規表現における`[abc]`とか`[[:ascii:]]`用のクラスである。  
 addClassCharメソッドにて各クラスに対応する文字列をベタに埋め込む涙ぐましい処理を行っている。
-さすがにUnicodeに存在する膨大なクラスへの対応は見送った。許して。(/src/resource/regex.p4dの最下部参照)  
+さすがにUnicodeに存在する膨大なクラスへの対応は見送った。許して。([/src/resource/regex.p4d](https://github.com/Y--Tamura/peg4d-java/blob/nezex/src/resource/regex.p4d)の最下部参照)  
 
 getLetterの実装はかなり怪しい。  
 toStringで格納された文字をすべて'/'で区切る形で表示するようしてあるが、ここまで作ってPEGにも`[abc]`みたいな書き方が
