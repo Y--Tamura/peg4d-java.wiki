@@ -7,18 +7,17 @@
 ## パッケージ org.peg4d.regex 内の各クラスの簡単な解説
 ### index
 
-	+ [RegexObjectGenerator](#RegexObjectGenerator)
-	+ [RegexObject](#RegexObject)
-		+ [RegSeq](#RegSeq)
-		+ [RegChoice](#RegChoice)
-		+ [RegCharSet](#RegCharSet)
-		+ [RegCharAny](#RegCharAny)
-		+ [RegCharBracket](#RegCharBracket)
-		+ [RegNonTerminal](#RegNonTerminal)
-		+ [RegNull](#RegNull)
-	+ [Quantifier](#Quantifier)
-	+ [RegexPegGenerator](#RegexPegGenerator)
-
+* [RegexObjectGenerator](#RegexObjectGenerator)  
+* [RegexObject](#RegexObject)  
+	* [RegSeq](#RegSeq)  
+	* [RegChoice](#RegChoice)  
+	* [RegCharSet](#RegCharSet)  
+	* [RegCharAny](#RegCharAny)  
+	* [RegCharBracket](#RegCharBracket)  
+	* [RegNonTerminal](#RegNonTerminal)  
+	* [RegNull](#RegNull)  
+* [Quantifier](#Quantifier)  
+* [RegexPegGenerator](#RegexPegGenerator)  
 
 ##RegexObjectGenerator
 
