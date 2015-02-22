@@ -13,7 +13,7 @@ outputpegfileは正規表現から変換されたPEGを書き出すファイル�
 ### index
 
 * [RegexObjectGenerator](#RegexObjectGenerator)  
-* [RegexObject](RegexObject)  
+* [RegexObject](#RegexObject)  
 	* [RegSeq](#RegSeq)  
 	* [RegChoice](#RegChoice)  
 	* [RegCharSet](#RegCharSet)  
