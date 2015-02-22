@@ -26,7 +26,9 @@ outputpegfileは正規表現から変換されたPEGを書き出すファイル�
 
 ## <a name="OGen"> RegexObjectGenerator
 正規表現AST(ParsingObject)からPEGAST(RegexObject)への変換をconvertメソッドで行っている。  
-piメソッドでORの展開を行い、pi2メソッドで演算子の展開を行っている。  
+ParsingObjectのタグ情報を基に対応するRegexObjectのインスタンスを作っている。  
+
+その後、piメソッドでORの展開を行い、pi2メソッドで演算子の展開を行っている。  
 (sortChoiceメソッドは悪名高いORの長さ降順ソートである)　　
 
 したがって名称が紛らわしいがcontinuationBasedConversionメソッドで行っているのは演算子のOR展開だけである。  
