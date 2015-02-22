@@ -1,13 +1,13 @@
 # NEZEX
 
-最新版はY--Tamura/peg4d-javaの[nezex](https://github.com/Y--Tamura/peg4d-java/tree/nezex)ブランチです  
+最新版はY--Tamura/peg4d-javaの[nezex](https://github.com/Y--Tamura/peg4d-java/tree/nezex)ブランチ  
 正規表現PEGは [/src/resource/regex.p4d](https://github.com/Y--Tamura/peg4d-java/blob/nezex/src/resource/regex.p4d) にありまぁす
 
 実行コマンドは  
 `java -jar nez-x.x.x.jar nezex -r <regexfile> -i <inputfile> -o <outputpegfile>`  
 で、`-i`と`-o`は省略可能です。  
 regexfileは変換対象の正規表現の書かれたファイルで、inputファイルはその正規表現を用いて解析したい文字列ファイル、
-outputpegfileは正規表現から変換されたPEGを書き出すファイルで、指定がなければ(./nezex.p4d)となります。
+outputpegfileは正規表現から変換されたPEGを書き出すファイルで、指定がなければ(./nezex.p4d)となる。
 
 ## パッケージ org.peg4d.regex 内の各クラスの簡単な解説
 ### index
@@ -45,7 +45,7 @@ piメソッドでORの展開を行い、pi2メソッドで演算子の展開を�
 
 `boolean writePegMode`は`toString()`時に`boolean look`がtrueならば`<def T e>`や`<isa T>`のようにするか否かのフラグである。(setWriteModeメソッドで一括変更できる)　　
 
-toStringで出てくるのはPEGルールであり、中身の文字列ではない。　　
+toStringで出てくるのはPEGルールであり、中身の文字列ではない。  
 抽象メソッドgetLetterはtoStringと違い、非終端記号から終端記号まで辿って実際の文字列を取ってくる(ようがんばっている)。
 
 ### <a name="ObjSeq"> RegSeq
