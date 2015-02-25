@@ -4,7 +4,7 @@
 正規表現PEGは [/src/resource/regex.p4d](https://github.com/Y--Tamura/peg4d-java/blob/nezex/src/resource/regex.p4d) にありまぁす
 
 実行コマンドは  
-`java -jar nez-x.x.x.jar nezex -r <regexfile> -i <inputfile> -o <outputpegfile>`  
+`nezex -r <regexfile> -i <inputfile> -o <outputpegfile>`  
 で、`-i`と`-o`は省略可能。  
 regexfileは変換対象の正規表現の書かれたファイルで、inputファイルはその正規表現を用いて解析したい文字列ファイル、
 outputpegfileは正規表現から変換されたPEGを書き出すファイルで、指定がなければ(./nezex.p4d)となる。
