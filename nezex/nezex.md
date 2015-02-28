@@ -6,7 +6,7 @@
 実行コマンドは  
 `nezex -r <regexfile> -i <inputfile> -o <outputpegfile>`  
 で、`-i`と`-o`は省略可能。  
-regexfileは変換対象の正規表現の書かれたファイルで、inputファイルはその正規表現を用いて解析したい文字列ファイル、
+regexfileは変換対象の正規表現の書かれたファイルで、inputfileはその正規表現を用いて解析したい文字列ファイル、
 outputpegfileは正規表現から変換されたPEGを書き出すファイルで、指定がなければ(./nezex.p4d)となる。
 
 ## パッケージ org.peg4d.regex 内の各クラスの簡単な解説
